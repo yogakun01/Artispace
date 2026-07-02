@@ -39,3 +39,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Temporary audit & debug scripts
+audit-*.js
+check-*.js
+test-*.js
+fix-*.js
+run-*.js
+
+# Debug output
+order-debug.log
+
+test-db.mjs
