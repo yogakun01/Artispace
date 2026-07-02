@@ -4,14 +4,11 @@ import { supabase } from "@/lib/supabase";
 
 export async function POST(req: NextRequest) {
   const requestId = Math.random().toString(36).slice(2, 8).toUpperCase();
-  const fs = require('fs');
   const log = (msg: string) => {
     console.log(`[POST /api/orders][${requestId}] ${msg}`);
-    fs.appendFileSync('order-debug.log', `[POST /api/orders][${requestId}] ${msg}\n`);
   };
   const logError = (msg: string) => {
     console.error(`[POST /api/orders][${requestId}] ❌ ${msg}`);
-    fs.appendFileSync('order-debug.log', `[POST /api/orders][${requestId}] ❌ ${msg}\n`);
   };
 
   log("Request diterima");
